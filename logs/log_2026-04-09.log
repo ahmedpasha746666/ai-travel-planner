@@ -1,0 +1,40 @@
+2026-04-09 16:00:33,954 - INFO - TravelPlanner initialized......
+2026-04-09 16:00:33,955 - INFO - city set successfully : hyderabad
+2026-04-09 16:00:33,955 - INFO - interest set successfully : charminar , golconda , ramoji flim city
+2026-04-09 16:00:35,031 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:00:35,063 - INFO - itineary created successfully
+2026-04-09 16:00:36,111 - INFO - TravelPlanner initialized......
+2026-04-09 16:00:36,111 - INFO - city set successfully : hyderabad
+2026-04-09 16:00:36,111 - INFO - interest set successfully : charminar , golconda , ramoji flim city
+2026-04-09 16:00:36,896 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:00:36,898 - INFO - itineary created successfully
+2026-04-09 16:01:15,529 - INFO - TravelPlanner initialized......
+2026-04-09 16:01:15,530 - INFO - city set successfully : hyderabad
+2026-04-09 16:01:15,530 - INFO - interest set successfully : charminar , golconda , ramoji flim city
+2026-04-09 16:01:17,468 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:01:17,470 - INFO - itineary created successfully
+2026-04-09 16:03:07,966 - INFO - TravelPlanner initialized......
+2026-04-09 16:03:07,966 - INFO - city set successfully : hyderabad
+2026-04-09 16:03:07,967 - INFO - interest set successfully : charminar , golconda , ramoji flim city
+2026-04-09 16:03:08,846 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:03:08,874 - INFO - itineary created successfully
+2026-04-09 16:04:10,463 - INFO - TravelPlanner initialized......
+2026-04-09 16:04:10,463 - INFO - city set successfully : hyderabad
+2026-04-09 16:04:10,464 - INFO - interest set successfully : charminar , golconda , ramoji flim city
+2026-04-09 16:04:11,317 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:04:11,338 - INFO - itineary created successfully
+2026-04-09 16:06:24,890 - INFO - TravelPlanner initialized......
+2026-04-09 16:06:24,891 - INFO - city set successfully : delhi
+2026-04-09 16:06:24,891 - INFO - interest set successfully : red fort , kutub minar , lotus temple
+2026-04-09 16:06:25,848 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:06:25,850 - INFO - itineary created successfully
+2026-04-09 16:06:27,277 - INFO - TravelPlanner initialized......
+2026-04-09 16:06:27,277 - INFO - city set successfully : delhi
+2026-04-09 16:06:27,277 - INFO - interest set successfully : red fort , kutub minar , lotus temple
+2026-04-09 16:06:28,066 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:06:28,068 - INFO - itineary created successfully
+2026-04-09 16:07:26,473 - INFO - TravelPlanner initialized......
+2026-04-09 16:07:26,474 - INFO - city set successfully : hyderabad
+2026-04-09 16:07:26,474 - INFO - interest set successfully : kapil kavuri hub , kapil agro farm , kapil towers 
+2026-04-09 16:07:27,352 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-09 16:07:27,354 - INFO - itineary created successfully

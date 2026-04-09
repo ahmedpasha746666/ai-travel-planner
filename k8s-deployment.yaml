@@ -1,0 +1,53 @@
+apiversion: apps/v1
+kind: Deployment
+
+
+metadata:
+name: ai-travall-recommender-deployment
+labels:
+  app: ai-travall-recommender
+
+spec:
+replicas: 3
+selector:
+  matchLabels:
+    app: ai-travall-recommender
+
+
+template:
+  matadata:
+    labels:
+      app: ai-travall-recommender
+
+
+  spec:
+    containers:
+      - name: ai-travall-recommender-container
+        image: ahmedpasha/ai-travall-recommender:latest
+        imagepullpolicy: Always
+        ports:
+          - containerPort: 8000
+
+        envFrom:
+          - secretRef:
+              name: ai-travall-recommender-secret
+
+--- 
+
+
+apiversion: v1
+kind: service
+
+metadata:
+name: ai-travall-recommender-service
+labels:
+  app: ai-travall-recommender
+
+spec:
+type: LoadBalancer
+selector:
+  app: ai-travall-recommender
+ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 8000
